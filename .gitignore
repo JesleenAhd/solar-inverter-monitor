@@ -1,0 +1,12 @@
+build/
+dist/
+.env
+.env.*
+__pycache__/
+*.egg-info/
+.venv/
+node_modules/
+.DS_Store
+secrets.h
+*.bin
+*.elf

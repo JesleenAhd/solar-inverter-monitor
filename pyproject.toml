@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sunframe-inverter"
+version = "1.0.0"
+description = "Read scaled SunSpec inverter registers from a snapshot or Modbus TCP"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+sunframe = "sunframe.__main__:main"
+
+[tool.setuptools]
+packages = ["sunframe"]
